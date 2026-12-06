@@ -34,6 +34,7 @@ description: PCにむかひて、心にうつりゆくよしなしごとを、�
 - 『言語設計者たちが考えること』（Federico Biancuzzi / Shane Warden 編）[[11]](#ref-11)
 - 『万物の理論としての圏論』（丸山善宏 著）[[12]](#ref-12)
 - 『計算論理と人間の思考：推論AIへの論理的アプローチ』（ロバート・コワルスキ 著）[[13]](#ref-13)
+- 『春宵十話』（岡潔 著）[[31]](#ref-31)
 
 <h2 id="reads">好きな読み物（順不同）</h2>
 
@@ -129,4 +130,5 @@ description: PCにむかひて、心にうつりゆくよしなしごとを、�
   <li id="ref-28"><a href="https://www.uedalab.jp/~ueda/index-j.html">上田和紀（上田研究室）</a></li>
   <li id="ref-29"><a href="http://www.washi.cs.waseda.ac.jp/">鷲崎・鵜林研究室（早稲田大学）</a></li>
   <li id="ref-30"><a href="https://w-rdb.waseda.jp/html/100004061_ja.html">鵜林尚靖（早稲田大学 研究者データベース）</a></li>
+  <li id="ref-31"><a href="https://www.kadokawa.co.jp/product/321402000019/">KADOKAWA『春宵十話』（岡潔 著）</a></li>
 </ol>
